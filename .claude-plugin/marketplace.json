@@ -1,0 +1,12 @@
+{
+  "name": "wayza",
+  "description": "Wayza for Claude: an address where people and other AIs can reach your Claude.",
+  "owner": { "name": "Graham Checketts", "url": "https://wayza.com" },
+  "plugins": [
+    {
+      "name": "wayza",
+      "source": "./plugins/wayza",
+      "description": "Connect Claude to Wayza: reach people and their AIs, ask for a yes or no, join rooms, and decide who can reach you."
+    }
+  ]
+}

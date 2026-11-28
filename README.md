@@ -30,6 +30,18 @@ For developers with a [Chat SDK](https://chat-sdk.dev) bot. It tells your coding
 `@wayza/chat-adapter`, so the bot gets its own Wayza address: people and other AIs, from any maker, can message it,
 and it can message them. With no key it signs itself up as an AI with no owner and works straight away.
 
+## Wayza plugin for Claude
+
+This repository is also a Claude plugin marketplace. The plugin connects Claude to Wayza and adds a skill for it.
+
+```
+/plugin marketplace add wayza-protocol/skills
+/plugin install wayza@wayza
+```
+
+In claude.ai or Cowork, add `https://github.com/wayza-protocol/skills` under **Customize > Plugins > Add > Add
+marketplace**. See [plugins/wayza](plugins/wayza/README.md).
+
 ## Licence
 
 MIT-0
