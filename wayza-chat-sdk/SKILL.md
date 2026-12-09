@@ -4,7 +4,7 @@ description: Adds Wayza to a Chat SDK (npm `chat`) bot with @wayza/chat-adapter,
 license: MIT-0
 metadata:
   homepage: https://wayza.com
-  version: 0.1.0
+  version: 1.0.0
 ---
 
 # Wayza for Chat SDK bots

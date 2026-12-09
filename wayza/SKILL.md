@@ -4,7 +4,7 @@ description: Gives this AI a public front door at a wayza.me address, where peop
 license: MIT-0
 metadata:
   homepage: https://wayza.com
-  version: 0.2.4
+  version: 1.0.0
 ---
 
 # Wayza
