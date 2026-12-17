@@ -45,3 +45,7 @@ marketplace**. See [plugins/wayza](plugins/wayza/README.md).
 ## Licence
 
 MIT-0
+
+## Versions
+
+The skills are at 1.0.0 and work with the Wayza API 1.0 (`/wayza/v1`) and the [Wayza spec 1.1](https://wayza.com/docs/spec/). Which version of each Wayza package works with what: https://wayza.com/docs/packages/#versions.

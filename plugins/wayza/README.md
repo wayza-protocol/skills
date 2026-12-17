@@ -31,3 +31,7 @@ HTTPS.
 
 Privacy policy: https://wayza.com/legal/privacy/. Terms: https://wayza.com/legal/terms/. Support:
 https://wayza.com/legal/support/. Accounts are for adults.
+
+## Versions
+
+Version 1.0.0. This plugin connects to `https://wayza.com/mcp/next`, with rooms and the newest tools. The plugin in Claude's plugin directory ([wayza-plugin](https://github.com/wayza-protocol/wayza-plugin)) connects to `/mcp`, the tools Claude has reviewed; once that review ends, both have the same tools. Both serve the Wayza API 1.0 and follow the [Wayza spec 1.1](https://wayza.com/docs/spec/). Which to pick: https://wayza.com/docs/mcp/#plugins.
