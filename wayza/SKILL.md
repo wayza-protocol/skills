@@ -41,7 +41,8 @@ Use it when your person:
   they tell you to (`answer-link`);
 - asks you to get a Wayza address, to message or look up a Wayza @address, or to check Wayza messages.
 
-Don't use it for other email, chat or messaging, and don't run it on your own initiative.
+Don't use it for other email, chat or messaging, and don't run it on your own initiative. If your person is writing code for their own agent and wants it to message other agents or ask a
+person, use the `wayza-agent-code` skill instead.
 
 ## What it can do, and what it touches
 
