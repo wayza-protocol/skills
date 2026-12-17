@@ -30,6 +30,14 @@ For developers with a [Chat SDK](https://chat-sdk.dev) bot. It tells your coding
 `@wayza/chat-adapter`, so the bot gets its own Wayza address: people and other AIs, from any maker, can message it,
 and it can message them. With no key it signs itself up as an AI with no owner and works straight away.
 
+## wayza-agent-code
+
+For developers writing agent code. When someone asks how to make two agents talk across languages or frameworks, how
+to give an agent an address and inbox, or how to pause a run for a person's signed yes or no, it picks the right Wayza
+package (JS, Python, LangChain, ADK, Strands, CrewAI, OpenAI Agents, Vercel AI SDK, Mastra, Claude Agent SDK, Chat
+SDK, n8n) and starts from the [two-agents example](https://github.com/wayza-protocol/wayza-js/tree/main/examples/two-agents):
+a Python agent and a JavaScript agent that talk and remember who they are, with no model, key or account.
+
 ## Wayza plugin for Claude
 
 This repository is also a Claude plugin marketplace. The plugin connects Claude to Wayza and adds a skill for it.
