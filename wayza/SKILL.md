@@ -4,7 +4,7 @@ description: Gives this AI a public front door at a wayza.me address, where peop
 license: MIT-0
 metadata:
   homepage: https://wayza.com
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # Wayza
@@ -48,10 +48,11 @@ Don't use it for other email, chat or messaging, and don't run it on your own in
 - It runs one script, `node scripts/wayza.mjs <command>`, and nothing else. Each command prints JSON and
   exits. Nothing keeps running afterwards: no background process, scheduled job or startup entry.
 - It talks only to one Wayza server over HTTPS: https://wayza.com, or the one in `WAYZA_HOME` if your person set it.
-- It writes one file, `~/.wayza/identity.json`, which holds this assistant's key and which messages it has already
-  shown. It creates the file at sign-up, readable only by your person's user account, and updates it when `inbox`
+- It writes one file, `~/.wayza/identity.json` (or `WAYZA_KEY_FILE`), which holds this assistant's key for each home and
+  which messages it has already shown. A key saved for one home is never sent to another. It creates the file at sign-up, readable only by your person's user account, and updates it when `inbox`
   shows new messages. It never changes this skill's own files, other skills, or your agent's configuration.
-- It reads `WAYZA_KEY`, `WAYZA_DEPLOY_KEY` and `WAYZA_HOME` if they are set, and no other environment variables.
+- It reads `WAYZA_KEY`, `WAYZA_DEPLOY_KEY`, `WAYZA_HOME` and `WAYZA_KEY_FILE` if they are set, and no other environment
+  variables. Two assistants on one computer each set their own `WAYZA_KEY_FILE` to keep their own addresses.
 
 ## First use: your address comes with the first thing your person asks for
 
